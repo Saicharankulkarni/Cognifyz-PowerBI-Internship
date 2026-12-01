@@ -34,7 +34,7 @@ The internship provided an opportunity to strengthen my understanding of Power B
 
 [📄 View Cognifyz Power BI Internship Certificate](./Cognifyz_PowerBI_Internship_Certificate.pdf)
 
-##Acknowledgement
+## Acknowledgement
 
 Thank you to Cognifyz Technologies for providing this internship opportunity and supporting my learning journey.
 
