@@ -1,5 +1,5 @@
 
-# 📊 Power BI Internship – Cognifyz Technologies
+# Power BI Internship – Cognifyz Technologies
 
 ## 👨‍💻 Internship Overview
 
@@ -13,14 +13,14 @@ I completed a Power BI internship at **Cognifyz IT Solutions Pvt. Ltd.**, where 
 - **Domain:** Data Analytics
 - **Tool:** Microsoft Power BI
 
-## 🎯 Learning Focus
+## Learning Focus
 
 - Data analysis using Power BI.
 - Data visualization and reporting.
 - Creating interactive dashboards.
 - Analyzing trends and presenting insights.
 
-## 📚 Internship Experience
+## Internship Experience
 
 The internship provided an opportunity to strengthen my understanding of Power BI and data analysis through assigned tasks and learning activities.
 
@@ -30,11 +30,11 @@ The internship provided an opportunity to strengthen my understanding of Power B
 - Data Analysis
 - Data Visualization
 
-## 📜 Certificate
+## Internship Certificate
 
-Internship completion certificate received from Cognifyz IT Solutions Pvt. Ltd.
+[📄 View Cognifyz Power BI Internship Certificate](./Cognifyz_PowerBI_Internship_Certificate.pdf)
 
-## 🙌 Acknowledgement
+##Acknowledgement
 
 Thank you to Cognifyz Technologies for providing this internship opportunity and supporting my learning journey.
 
